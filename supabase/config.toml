@@ -1,0 +1,16 @@
+project_id = "psaxwrpffqbjciuthwac"
+
+[functions.firecrawl-scrape]
+verify_jwt = false
+
+[functions.firecrawl-search]
+verify_jwt = false
+
+[functions.verify-api-key]
+verify_jwt = false
+
+[functions.fetch-platform-data]
+verify_jwt = true
+
+[functions.ai-copilot]
+verify_jwt = false
